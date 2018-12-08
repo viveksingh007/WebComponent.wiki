@@ -6,6 +6,6 @@ Open command prompt and type below command <BR>
 `npm -v` <br>
 **Install the Angular CLI**<br>
 `npm install -g @angular/cli`<br>
-Check the installed angular cli version<br>
+**Check the installed angular cli version**<br>
 `ng --version`
 
