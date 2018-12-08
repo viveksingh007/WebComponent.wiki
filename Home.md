@@ -7,5 +7,10 @@ Open command prompt and type below command <BR>
 **Install the Angular CLI**<br>
 `npm install -g @angular/cli`<br>
 **Check the installed angular cli version**<br>
-`ng --version`
+Open command prompt and type below command <BR>
+`ng --version`<br>
+**To create a new workspace and initial app project:**<BR>
+Run the CLI command ng new and provide the name my-app, as shown here:<br>
+`ng new my-app`
+
 
